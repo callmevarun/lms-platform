@@ -5,7 +5,7 @@ class LessonProgress(models.Model):
     enrollment = models.ForeignKey(
         Enrollment,
         on_delete=models.CASCADE,
-        related_name="lesson_progress"
+        related_name="lesson_progression"
     )
     lesson = models.ForeignKey(
         Lesson,
